@@ -1,7 +1,7 @@
-// MAMAK MILE — Midnight Order Run: build script for the make.fun entry.
-// Copies the static game/ folder and the screenshots/ to the output dir and
-// writes dossier.json with the vendored make.fun library. Serve game/ with
-// 'node serve.ts' and open http://localhost:8080.
+// Build script for the MAMAK MILE arcade game entry on make.fun.
+// Copies the static canvas game folder and the screenshots folder into
+// the configured output directory, then writes a dossier.json describing
+// the entry so it can be packaged and served as a make.fun arcade game.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
